@@ -19,7 +19,9 @@ object Downloader {
             req.addOption("-f", "bv*+ba/b")
             req.addOption("--merge-output-format", "mp4")
 
-            YoutubeDL.getInstance().execute(req, null) { p, _, _ -> onProgress(p) }
+            YoutubeDL.getInstance().execute(req) { progress, _ ->
+                onProgress(progress)
+            }
             dir
         }
 }
