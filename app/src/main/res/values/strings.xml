@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VidGrab</string>
+    <string name="hint">الصق رابط يوتيوب أو فيسبوك</string>
+    <string name="download">تحميل</string>
+    <string name="ready">جاهز</string>
+    <string name="downloading">جارٍ التحميل…</string>
+    <string name="done">تم الحفظ في مجلد التطبيق</string>
+    <string name="failed">فشل:</string>
+    <string name="enter_url">أدخل رابطاً أولاً</string>
+</resources>
